@@ -1,4 +1,4 @@
-# Multifunctions-server Build Demo Using PIOARDUINO
+# Multifunctions-server Build Demo (Using PIOARDUINO)
 
 ***READ THIS DOCUMENT AT LEAST THREE TIMES BEFORE DOING ANYTHING ELSE***
 
@@ -9,47 +9,62 @@ This test repository/application should build WITHOUT ANY modifications using
 * Arduino IDE
 * Arduino CLI
 
-Test appllication uses following ZIP libraries which PIOARDUINO fetch "automagic" during build process into project from Github repositories
+
+
+Test application uses ZIP libraries which PIOARDUINO fetch "automagic" during build process into project from Github repositories
+
+
 
 Project's application workhorse is from (ZIP) library examples modified file
 
 * src/servers.cpp
 
 
-**Used library**                     **Version**
+
+ESP32 Dev Module
+
+XIAO\_ESP32S3
+
+
+
+\*\*Used library\*\*                     \*\*Version\*\*
 
 WiFi                             3.3.11
 
 Networking                       3.3.11
 
+LittleFS                         3.3.11
+
 FS                               3.3.11
 
-ESP32\_Multitasking\_Network\_Suite 1.0.7   
+ESP32\_Multitasking\_Network\_Suite 1.0.7   (ZIP library)
 
-LightweightSTL                   1.0.17
+LightweightSTL                   1.0.17  (ZIP library)
 
-ThreadSafeFS                     1.1.0
+ThreadSafeFS                     1.1.0   (ZIP library)
 
-cronDaemon                       1.0.0   (not required in this test suite)
+cronDaemon                       1.0.0   (ZIP library, not used in this test suite)
 
-ThreadSafePing                   1.0.9   (not required in this test suite)
+ThreadSafePing                   1.0.9   (ZIP library, not used in this test suite)
 
 
 
 * https://github.com/BojanJurca/Multitasking-Http-Ftp-Telnet-Ntp-Smtp-Servers-and-clients-for-ESP32-Arduino-Library
 * https://github.com/BojanJurca/Lightweight-Standard-Template-Library-STL-for-Arduino
 * https://github.com/BojanJurca/Thread-safe-file-sytem-wrapper-Arduino-library-for-ESP32
+* https://github.com/BojanJurca/Cron-Daemon-for-Arduino
 * https://github.com/BojanJurca/Thread-safe-ping-Arduino-library-for-ESP32
 
 
 
-## STATUS: (2026-12-21)
+## STATUS: (2026-05-25)
 
-* Arduino IDE/CLI build is verified to work (windows build environment)
+* Arduino IDE/CLI is verified to build (windows build environment)
 * PIOARDUINO build is broken by ZIP library definition incompatibilities (Windows build environment)
 * dualcore build select randomly which core run each task
 (which make difficult to to implement tight real time controller task run the only task on dedicated core)
 * CppCheck is not updated for up to date libraries
+
 
 
 ## DO NOT !!!
