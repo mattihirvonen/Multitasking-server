@@ -76,6 +76,19 @@ nm:
 map:
 	copy $(MAP) .
 
+# - https://arduino.github.io/arduino-cli/0.19/commands/arduino-cli_lib_install/
+# If your update is from a .zip file (e.g., a newer version from GitHub),
+# just re-run the --zip-path install command — it will overwrite the old version.
+# - arduino-cli lib install --zip-path /path/to/library.zip
+# - arduino-cli lib install "https://github.com/username/repo/archive/refs/heads/main.zip"
+# Tip: If you often install from GitHub, you can skip downloading the .zip manually by using:
+# - arduino-cli lib install "https://github.com/username/repo/archive/refs/heads/main.zip"
+installZIP:
+#	arduino-cli lib install "https://github.com/username/repo/archive/refs/heads/main.zip"
+	arduino-cli lib install --git-url "https://github.com/BojanJurca/Thread-safe-ping-Arduino-library-for-ESP32.git"
+#	arduino-cli lib install "https://github.com/BojanJurca/Lightweight-Standard-Template-Library-STL-for-Arduino/archive/refs/heads/main.zip"
+#	arduino-cli lib install "https://github.com/BojanJurca/Multitasking-Http-Ftp-Telnet-Ntp-Smtp-Servers-and-clients-for-ESP32-Arduino-Library/archive/refs/heads/main.zip"
+
 #-------------------------------------------------------------------------------
 
 # This do not equal normal project clean for rebuild application sorces from scratch !!!
