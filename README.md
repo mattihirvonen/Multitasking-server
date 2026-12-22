@@ -24,25 +24,25 @@ Supported devices in this PIOARDUINO example project (select "default_envs" in p
 * XIAO\_ESP32S3
 
 
-\*\*Used library\*\*                     \*\*Version\*\*
+**Used library** \@ **Version**
 
-WiFi                             3.3.11
+WiFi \@ 3.3.11
 
-Networking                       3.3.11
+Networking \@ 3.3.11
 
-LittleFS                         3.3.11
+LittleFS \@ 3.3.11
 
-FS                               3.3.11
+FS \@ 3.3.11
 
-ESP32\_Multitasking\_Network\_Suite 1.0.7   (ZIP library)
+ESP32\_Multitasking\_Network\_Suite \@ 1.0.7   (ZIP library)
 
-LightweightSTL                   1.0.17  (ZIP library)
+LightweightSTL \@ 1.0.17  (ZIP library)
 
-ThreadSafeFS                     1.1.0   (ZIP library)
+ThreadSafeFS \@ 1.1.0   (ZIP library)
 
-cronDaemon                       1.0.0   (ZIP library, not used in this test suite)
+cronDaemon \@ 1.0.0   (ZIP library, not used in this test suite)
 
-ThreadSafePing                   1.0.9   (ZIP library, not used in this test suite)
+ThreadSafePing \@ 1.0.9   (ZIP library, not used in this test suite)
 
 
 
@@ -54,10 +54,10 @@ ThreadSafePing                   1.0.9   (ZIP library, not used in this test sui
 
 
 
-## STATUS: (2026-05-25)
+## STATUS: (2026-12-21)
 
-* Arduino IDE/CLI is verified to build (windows build environment)
-* PIOARDUINO build is broken by ZIP library definition incompatibilities (Windows build environment)
+* Arduino IDE/CLI is verified to build (windows build environment, add zip libraries to Arduino tools !!!)
+* PIOARDUINO build use ZIP libraryed included into "libdeps" sub directory (Windows build environment)
 * dualcore build select randomly which core run each task
 (which make difficult to to implement tight real time controller task run the only task on dedicated core)
 * CppCheck is not updated for up to date libraries
