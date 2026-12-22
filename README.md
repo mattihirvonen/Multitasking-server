@@ -10,21 +10,20 @@ This test repository/application should build WITHOUT ANY modifications using
 * Arduino CLI
 
 
+Test application uses ZIP libraries which PIOARDUINO
+* unzip "automagic" during build process
 
-Test application uses ZIP libraries which PIOARDUINO fetch "automagic" during build process into project from Github repositories
-
+Test applicaion can use also GitHub (or Arduino) repositories for libraries and
+* fetch "automagic" during build process into project from Github repositories
 
 
 Project's application workhorse is from (ZIP) library examples modified file
-
 * src/servers.cpp
 
 
-
-ESP32 Dev Module
-
-XIAO\_ESP32S3
-
+Supported devices in this PIOARDUINO example project (select "default_envs" in platformio.ini file)
+* ESP32 Dev Module
+* XIAO\_ESP32S3
 
 
 \*\*Used library\*\*                     \*\*Version\*\*
@@ -89,6 +88,7 @@ Repository contain some extra tool files
   * copy Arduino tool chain generated project's symbol table "map" file to project's main directory (**map**)
   * generate mixed source code/assembly language absolute listing of build result application (**objdump**)
   * generate symbol table map using own command line options (**nm**)
+
 * ***cppcheck.cppcheck***  CppCheck project file to use external CppCheck tool to inspect project sources. Note: If include directories are properly configured in project file, then CppCheck analyse also library code/header files
 
 ## Makefile
@@ -120,12 +120,15 @@ Arduino library header and source files for CppCheck analyse's include directori
 
 ## Library Versions
 
-Dependency graph tested to build with **PIOARDUINO** in windows environment
+Library dependency list of build with **PIOARDUINO** in windows environment
 
-* ThreadSafePing @ 1.0.8+sha.8c322dd
-* LightweightSTL @ 1.0.13+sha.b8c6b73
-* ESP32\_Multitasking\_Network\_Suite @ 1.0.3+sha.806c8df
-* ThreadSafeFS @ 1.0.1
+* SPI @ 3.3.5
+* Wire @ 3.3.5
+* ESP32\_Multitasking\_Network\_Suite @ 1.0.7
+* ThreadSafeFS @ 1.1.0
+* LightweightSTL @ 1.0.17
+* ThreadSafePing @ 1.0.9
+* cronDaemon @ 1.0.0
 * LittleFS @ 3.3.5
 * WiFi @ 3.3.5
 
@@ -135,4 +138,3 @@ Dependency graph tested to build with **PIOARDUINO** in windows environment
 
 * ***-Wno-missing-field-initializers*** required do disable build time warnings from "WiFi" library
 * ***-Wno-misleading-indentation*** required do disable build time warnings from "telnetServer" library
-
