@@ -1,3 +1,5 @@
+# NOTE: This file use GNU make syntax
+
 # Windows:
 # Use CodeBlocks / MinGW application package adopted GNU make (mingw32-make.exe),
 # which copied to "gmake.exe" and location directory is added to command prompt PATH variable.
@@ -91,7 +93,7 @@ installZIP:
 
 #-------------------------------------------------------------------------------
 
-# This do not equal normal project clean for rebuild application sorces from scratch !!!
+# This do not equal normal project clean for rebuild application sources from scratch !!!
 # Arduino's "cache clean" clean only applications previously built libraries cache NOT application itself
 #
 libclean:
