@@ -5,7 +5,7 @@
 This test repository/application should build WITHOUT ANY modifications using
 
 * https://randomnerdtutorials.com/vs-code-pioarduino-ide-esp32/
-* PIOARDUINO (fork from PlatformIO - ZIP librasy chain is broken !!!)
+* PIOARDUINO (fork from PlatformIO)
 * Arduino IDE
 * Arduino CLI
 
@@ -16,10 +16,8 @@ Test application uses ZIP libraries which PIOARDUINO
 Test applicaion can use also GitHub (or Arduino) repositories for libraries and
 * fetch "automagic" during build process into project from Github repositories
 
-
 Project's application workhorse is from (ZIP) library examples modified file
 * src/servers.cpp
-
 
 Supported devices in this PIOARDUINO example project (select "default_envs" in platformio.ini file)
 * ESP32 Dev Module
