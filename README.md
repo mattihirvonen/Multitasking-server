@@ -23,6 +23,8 @@ Supported devices in this PIOARDUINO example project (select "default_envs" in p
 * ESP32 Dev Module
 * XIAO\_ESP32S3
 
+See also my companion project "*ESPsunLogger*" where is used telnet, ftp (and http) server functions.
+
 
 **Used library** \@ **Version**
 
@@ -54,10 +56,10 @@ ThreadSafePing \@ 1.0.9   (ZIP library, not used in this test suite)
 
 
 
-## STATUS: (2026-12-21)
+## STATUS: (2026-12-23)
 
-* Arduino IDE/CLI is verified to build (windows build environment, add zip libraries to Arduino tools !!!)
-* PIOARDUINO build use ZIP libraryed included into "libdeps" sub directory (Windows build environment)
+* Arduino IDE/CLI is verified to build (windows build environment, add zip libraries to Arduino-IDE/CLI tools !!!)
+* PIOARDUINO build use ZIP libraries included into "libdeps" sub directory (Windows build environment)
 * dualcore build select randomly which core run each task
 (which make difficult to to implement tight real time controller task run the only task on dedicated core)
 * CppCheck is not updated for up to date libraries
